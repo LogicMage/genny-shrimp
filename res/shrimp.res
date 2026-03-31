@@ -1,0 +1,1 @@
+SPRITE shrimp "shrimp-sheet.bmp" 16p 16p NONE

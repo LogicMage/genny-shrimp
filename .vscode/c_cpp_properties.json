@@ -1,0 +1,19 @@
+{
+  "configurations": [
+    {
+      "name": "SGDK",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/opt/toolchains/mars/m68k-elf/include",
+        "/opt/toolchains/mars/m68k-elf/inc"
+      ],
+      "defines": [
+        "__SGDK__"
+      ],
+      "compilerPath": "/opt/toolchains/mars/m68k-elf/bin/m68k-elf-gcc",
+      "intelliSenseMode": "linux-gcc-x64",
+      "cStandard": "c11"
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Genesis ROM",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "/usr/bin/flatpak",
+      "args": [
+        "run",
+        "com.retrodev.blastem",
+        "out/rom.bin"
+      ],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "build-rom",
+      "MIMode": "gdb"
+    }
+  ]
+}
