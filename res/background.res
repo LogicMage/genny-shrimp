@@ -1,1 +1,1 @@
-IMAGE background aquarium.bmp
+IMAGE background aquarium-sm.bmp

@@ -1,0 +1,1 @@
+SPRITE cursor "cursor-sheet.bmp" 16p 16p NONE

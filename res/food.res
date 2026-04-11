@@ -1,0 +1,1 @@
+SPRITE food "food-sheet.bmp" 16p 16p NONE
